@@ -15,7 +15,7 @@ workflows:
         - 'actions/deploy-pages@v5.0.1'
         - 'actions/setup-node@v7.2.0'
         - 'actions/upload-pages-artifact@v5.0.0'
-        - 'jaywcjlove/github-action-contributors@v2.1.0'
+        - 'jaywcjlove/github-action-contributors@v2.2.0'
 dependencies:
     'actions/cache@v6.1.0':
         ref: 'v6.1.0'
@@ -54,9 +54,9 @@ dependencies:
         repo_id: 496012378
         uses:
             - 'actions/upload-artifact@bbbca2ddaa5d8feaa63e36b76fdaad77386f024f'
-    'jaywcjlove/github-action-contributors@v2.1.0':
-        ref: 'v2.1.0'
-        commit: 'sha1-1b74a53d91995ba1b910a997908bd86ec4869fed'
+    'jaywcjlove/github-action-contributors@v2.2.0':
+        ref: 'v2.2.0'
+        commit: 'sha1-7c055b13b82a59453e7419efffc0df86015ae0b9'
         owner_id: 1680273
         repo_id: 452136412
     'lycheeverse/lychee-action@v2.9.0':

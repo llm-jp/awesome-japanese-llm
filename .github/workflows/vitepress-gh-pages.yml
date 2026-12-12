@@ -37,7 +37,7 @@ jobs:
       - name: Install dependencies
         run: yarn install
       - name: Generate Contributors Image
-        uses: jaywcjlove/github-action-contributors@v2.1.0
+        uses: jaywcjlove/github-action-contributors@v2.2.0
         with:
           filter-author: (renovate\[bot\]|renovate-bot|dependabot\[bot\])
           output: figures/contributors.svg
