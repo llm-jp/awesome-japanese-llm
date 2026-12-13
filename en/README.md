@@ -21,6 +21,8 @@ A list of publicly available LLMs trained with a focus on Japanese, along with t
 
 Please point out any errors on the [issues page](https://github.com/llm-jp/awesome-japanese-llm/issues). Feel free to contribute directly with a pull request.
 
+The model list is also available in machine-readable form ([JSON](https://llm-jp.github.io/awesome-japanese-llm/en/models.json) / [CSV](https://llm-jp.github.io/awesome-japanese-llm/en/models.csv)). It is generated from the tables in this article when the site is built, with fields such as model name, developer, parameters, license, release year, and Hugging Face URLs.
+
 ::: details Table of Contents {open}
 [[toc]]
 :::

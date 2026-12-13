@@ -1,6 +1,7 @@
 import { defineConfig } from 'vitepress'
 import footnote from 'markdown-it-footnote'
 import { generateLlmsTxt, GITHUB_ONLY_BLOCK } from './llms'
+import { generateModelData } from './models'
 
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
@@ -62,8 +63,18 @@ export default defineConfig({
       },
     ],
   },
+  transformHead({ pageData }) {
+    // 機械可読なモデル一覧 (ビルド時に README の表から生成) をエージェントが見つけられるようにする
+    const locale = pageData.relativePath.match(/^(en|fr)\//)?.[1]
+    const prefix = `/awesome-japanese-llm/${locale ? `${locale}/` : ''}`
+    return [
+      ["link", { rel: "alternate", type: "application/json", href: `${prefix}models.json`, title: "Model list (JSON)" }],
+      ["link", { rel: "alternate", type: "text/csv", href: `${prefix}models.csv`, title: "Model list (CSV)" }],
+    ]
+  },
   buildEnd(siteConfig) {
     generateLlmsTxt(siteConfig)
+    generateModelData(siteConfig.srcDir, siteConfig.outDir)
   },
   locales: {
     root: {

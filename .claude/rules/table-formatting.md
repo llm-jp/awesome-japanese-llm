@@ -27,6 +27,10 @@ Columns of the テキスト生成 table: `モデル | 公開年 | 入出力で�
 - **公開年 means the year the developer started offering the model**, not the year it appeared on a particular platform. Example: tsuzumi 2 → 2025 (NTT 提供開始 2025-10-20), even though it reached Microsoft Foundry / Azure Marketplace on 2026-05-20.
 - **トークン数**: leave the cell **empty** when the context length is not publicly documented (as with tsuzumi). Do not substitute a figure for a different variant of the same series.
 
+# Generated Model List (models.json / models.csv)
+
+`.vitepress/models.ts` parses the tables under the model sections into `models.json` / `models.csv` at build time. A new column name that `HEADER_PATTERNS` does not recognize is reported as `[models] ... unmapped column` during `yarn docs:build`; add a pattern for it in the same change. Keep parameter sizes **bold** in the model / architecture / base-model cells, since that is where the generator reads the `parameters` field from.
+
 # Cell Content Formatting
 
 - **Do NOT use bullet-style lists inside table cells.** Avoid leading-hyphen pseudo-lists like `-項目A: 内容<br>-項目B: 内容<br>-項目C: 内容` — these read as Markdown bullets and clutter the table.
