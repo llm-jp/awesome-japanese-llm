@@ -1,6 +1,3 @@
-# Model list data files generated at site build time (published only after deployment)
-https?://llm-jp\.github\.io/awesome-japanese-llm/(en/|fr/)?models\.(json|csv)
-
 # HuggingFace (rate limits bot access aggressively)
 https?://huggingface\.co/.*
 
