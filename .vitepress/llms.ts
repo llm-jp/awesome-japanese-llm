@@ -1,13 +1,24 @@
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs'
 import { resolve, dirname } from 'node:path'
 import type { SiteConfig } from 'vitepress'
-
-const SITE_URL = 'https://llm-jp.github.io/awesome-japanese-llm'
+import { SITE_URL, FIELD_DESCRIPTIONS } from './models'
 
 const SOURCES = [
-  { src: 'README.md', out: 'llms-full.txt' },
-  { src: 'en/README.md', out: 'en/llms-full.txt' },
-  { src: 'fr/README.md', out: 'fr/llms-full.txt' },
+  {
+    src: 'README.md',
+    out: 'llms-full.txt',
+    dataNote: `> 機械可読なモデル一覧: ${SITE_URL}/models.json （CSV: ${SITE_URL}/models.csv ）。この全文の表から自動生成したもので、モデル名・開発元・パラメータ数・ライセンス・公開年・Hugging Face の URL などを項目ごとに取得できます。`,
+  },
+  {
+    src: 'en/README.md',
+    out: 'en/llms-full.txt',
+    dataNote: `> Machine-readable model list: ${SITE_URL}/en/models.json (CSV: ${SITE_URL}/en/models.csv). Generated from the tables below, with fields such as name, developer, parameters, license, release year, and Hugging Face URLs.`,
+  },
+  {
+    src: 'fr/README.md',
+    out: 'fr/llms-full.txt',
+    dataNote: `> Liste des modèles lisible par machine : ${SITE_URL}/fr/models.json (CSV : ${SITE_URL}/fr/models.csv). Générée à partir des tableaux ci-dessous, avec des champs tels que le nom, le développeur, le nombre de paramètres, la licence, l'année de sortie et les URL Hugging Face.`,
+  },
 ] as const
 
 const INDEX = `# 日本語LLMまとめ (Overview of Japanese LLMs)
@@ -16,6 +27,19 @@ const INDEX = `# 日本語LLMまとめ (Overview of Japanese LLMs)
 
 - GitHub リポジトリ: https://github.com/llm-jp/awesome-japanese-llm
 - This overview of Japanese LLMs is also available in English and French.
+
+## 構造化データ (Structured data)
+
+モデル一覧を表のパースなしで使うには、こちらを取得してください。README の表からビルド時に自動生成しています。
+To use the model list without parsing Markdown tables, fetch these files. They are generated from the README tables at build time.
+
+- [models.json](${SITE_URL}/models.json): 全モデルの一覧（JSON、日本語）。\`models\` 配列の各要素が表の 1 行に対応する
+- [models.csv](${SITE_URL}/models.csv): 同じ内容の CSV（UTF-8 BOM 付き）
+- [English models.json](${SITE_URL}/en/models.json) / [CSV](${SITE_URL}/en/models.csv)
+- [Français models.json](${SITE_URL}/fr/models.json) / [CSV](${SITE_URL}/fr/models.csv)
+
+各モデルのフィールド (Fields of each model): ${Object.keys(FIELD_DESCRIPTIONS).join(', ')}.
+\`category\` は言語によらず共通のセクション ID（例: generative-scratch-general）、\`parameters\` は README に書かれたパラメータ数（例: "8b", "32b-a3b"）、\`huggingface_urls\` は Hugging Face のモデルページの URL。各フィールドの説明と生成日時は JSON の \`fields\` と \`generated_at\` にある。
 
 ## 全文 (Full content)
 
@@ -56,10 +80,12 @@ function cleanForLlms(content: string): string {
 export function generateLlmsTxt(siteConfig: SiteConfig): void {
   const { srcDir, outDir } = siteConfig
   writeFileSync(resolve(outDir, 'llms.txt'), INDEX)
-  for (const { src, out } of SOURCES) {
+  for (const { src, out, dataNote } of SOURCES) {
     const raw = readFileSync(resolve(srcDir, src), 'utf-8')
     const outPath = resolve(outDir, out)
     mkdirSync(dirname(outPath), { recursive: true })
-    writeFileSync(outPath, cleanForLlms(resolveIncludes(raw, srcDir)))
+    const text = cleanForLlms(resolveIncludes(raw, srcDir))
+    // 最初の見出しの直後に構造化データへの案内を入れる
+    writeFileSync(outPath, text.replace(/^(# .*\n)/, `$1\n${dataNote}\n\n`))
   }
 }

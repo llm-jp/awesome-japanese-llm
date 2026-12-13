@@ -21,6 +21,8 @@
 
 この記事の管理は GitHub で行っています。記事の間違いを発見した場合、あるいはモデルの追加提案を行いたい場合は、[GitHub Issues](https://github.com/llm-jp/awesome-japanese-llm/issues) 経由で報告していただけますと幸いです。
 
+モデル一覧は機械可読な形式（[JSON](https://llm-jp.github.io/awesome-japanese-llm/models.json) / [CSV](https://llm-jp.github.io/awesome-japanese-llm/models.csv)）でも取得できます。この記事の表からサイトのビルド時に自動生成しているもので、モデル名・開発元・パラメータ数・ライセンス・公開年・Hugging Face の URL などを項目ごとに扱えます。
+
 ::: details 目次 {open}
 [[toc]]
 :::

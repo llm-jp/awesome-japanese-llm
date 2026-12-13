@@ -21,6 +21,8 @@ Voici une liste des LLMs disponibles au grand public, axés sur l'apprentissage 
 
 N'hésitez pas à signaler les erreurs sur la page [issues](https://github.com/llm-jp/awesome-japanese-llm/issues). N'hésitez pas également à contribuer directement avec une pull request.
 
+La liste des modèles est également disponible dans un format lisible par machine ([JSON](https://llm-jp.github.io/awesome-japanese-llm/fr/models.json) / [CSV](https://llm-jp.github.io/awesome-japanese-llm/fr/models.csv)). Elle est générée à partir des tableaux de cet article lors de la construction du site, avec des champs tels que le nom du modèle, le développeur, le nombre de paramètres, la licence, l'année de sortie et les URL Hugging Face.
+
 ::: details Table des matières {open}
 [[toc]]
 :::

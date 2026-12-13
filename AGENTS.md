@@ -6,6 +6,20 @@ Claude-specific な条件付きルールについては `.claude/rules/` を参�
 
 ---
 
+## Machine-readable Model List
+
+If you only need to **read** the model list, do not parse the README tables. Use the JSON / CSV generated from them at site build time:
+
+- `https://llm-jp.github.io/awesome-japanese-llm/models.json` (Japanese), `https://llm-jp.github.io/awesome-japanese-llm/en/models.json`, `https://llm-jp.github.io/awesome-japanese-llm/fr/models.json`
+- `https://llm-jp.github.io/awesome-japanese-llm/models.csv` (and `en/`, `fr/`), UTF-8 with BOM
+
+Each element of `models` is one table row with fields such as `name`, `url`, `category` (section anchor ID, identical across languages), `release_year`, `parameters`, `architecture`, `base_model`, `developer`, `license`, `variants`, and `huggingface_urls`. Field descriptions and `generated_at` are in the JSON itself. To produce the files locally, run `yarn docs:build` and look in `.vitepress/dist/`.
+
+The README remains the single source of truth; the generator is `.vitepress/models.ts`. When **editing** the README:
+
+- Keep each table's header row recognizable by `HEADER_PATTERNS` in `.vitepress/models.ts`. If you add a table under a model section with a new column name, add a pattern for it there (the build prints `[models] ... unmapped column` otherwise).
+- Keep the `<a id="..."></a>` anchor before each heading; it becomes the `category` of the rows below it.
+
 ## Contributing Rules
 
 See CONTRIBUTING.md for:
