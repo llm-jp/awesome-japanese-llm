@@ -335,19 +335,6 @@
 | [CAT-Translate-0.8b](https://huggingface.co/cyberagent/CAT-Translate-0.8b) | 2025 | Sarashina2.2 (**0.8b**) | 日英 | SFT: 単言語データから LLM で合成した対訳コーパスで2段階に学習<br>強化学習: Multi-Objective GRPO<br>（LoRA を使用） | サイバーエージェント | MIT |
 | [LFM2-350M-ENJP-MT](https://huggingface.co/LiquidAI/LFM2-350M-ENJP-MT) | 2025 | LFM2 (**350m**) | 日英 | 日英双方向の翻訳向けにファインチューニング（学習データは不明） | Liquid AI | LFM Open License v1.0 |
 
-<a id="api-based-models"></a>
-### APIとして提供されているモデル
-
-|    | 公開年 |  入出力で扱える<br>トークン数 | 開発元  |  プラットフォーム |
-|:---|:---:|:---:|:---:|:---:|
-| [Sarashina](https://www.sbintuitions.co.jp/news/press/20261013_01/)<br>([Sarashina3 mini](https://www.sbintuitions.co.jp/blog/entry/2026/06/30/100000), [Sarashina3 nano](https://www.sbintuitions.co.jp/blog/entry/2026/06/30/100000)) | **2026** | | SB Intuitions | 独自, Cloud PF Type A |
-| [Sakana Namazu](https://sakana.ai/namazu/)<br>([sakana-namazu](https://console.sakana.ai/models?model=sakana-namazu)) | **2026** | 262,144 | Sakana AI | 独自 |
-| [Syn](https://www.upstage.ai/news/introducing-upstage-japan)<br>([Syn](https://aws.amazon.com/marketplace/pp/prodview-if7zjxeioy5pg), [Syn Pro](https://aws.amazon.com/marketplace/pp/prodview-d7vt6ap2jhvfg)) | 2025 | 32,768 | カラクリ, Upstage | AWS Marketplace (SageMaker) |
-| [tsuzumi](https://www.nttdata.com/global/ja/news/topics/2024/112000/)<br>([tsuzumi-7b](https://ai.azure.com/catalog/models/tsuzumi-7b), [tsuzumi 2](https://marketplace.microsoft.com/en-us/product/1681106214127.nttdata-tsuzumi-2-instruct-offer)) | 2025 | | NTT | Microsoft Foundry |
-| [PLaMo API](https://plamo.preferredai.jp/api) | 2024 | 32,768 | Preferred Networks | 独自 |
-| [LHTM-OPT](https://aws.amazon.com/marketplace/pp/prodview-nw62wpreit442) | 2024 | | オルツ | AWS Marketplace (SageMaker) |
-| [AIのべりすと](https://ai-novel.com/account_api.php) | 2021 | 2,400 ~ 8,192 | Bit192 | 独自 |
-
 <a id="autoencoding"></a>
 ## 入力テキストの処理に主に使うモデル
 
@@ -633,6 +620,55 @@
 |    | 公開年 |  アーキテクチャ  |  学習コーパス  |  開発元  | ライセンス |
 |:---|:---:|:---:|:---:|:---:|:---:|
 | [Japanese MULAN](https://huggingface.co/line-corporation/japanese-mulan-base)<br>([japanese-mulan-base](https://huggingface.co/line-corporation/japanese-mulan-base)) | 2025 | MULAN (AST + GLuCoSE) | 〜20k 社内音楽-テキストペア | LINEヤフー | Apache 2.0 |
+
+<a id="api-based-models"></a>
+## APIとして提供されているモデル
+
+開発元がAPIとして提供しているモデルを、用途別にまとめています。
+
+<a id="api-based-text-generation"></a>
+### テキスト生成
+
+|    | 公開年 | 入出力で扱える<br>トークン数 | 開発元 | プラットフォーム |
+|:---|:---:|:---:|:---:|:---:|
+| [Sarashina](https://www.sbintuitions.co.jp/news/press/20261013_01/)<br>([Sarashina3.2 mini thinking](https://www.sbintuitions.co.jp/blog/entry/2026/10/29/133000), [Sarashina3.2v nano thinking](https://www.sbintuitions.co.jp/blog/entry/2026/12/03/123347), [Sarashina3 nano](https://www.sbintuitions.co.jp/blog/entry/2026/06/30/100000)) | **2026** | 128k<br>(Sarashina3.2v nano thinking: 32k) | SB Intuitions | 独自, Cloud PF Type A |
+| [Sakana Namazu](https://sakana.ai/namazu/)<br>([sakana-namazu](https://console.sakana.ai/models?model=sakana-namazu)) | **2026** | 262,144 | Sakana AI | 独自 |
+| [PLaMo API](https://plamo.preferredai.jp/api)<br>([PLaMo 3.0 Prime](https://www.preferred.jp/ja/news/pr20260622), [PLaMo 3.1 Prime](https://www.preferred.jp/ja/news/pr20261027)) | **2026** | 256k (PLaMo 3.0 Prime) | Preferred Networks | 独自 |
+| [Syn](https://www.upstage.ai/news/introducing-upstage-japan)<br>([Syn](https://aws.amazon.com/marketplace/pp/prodview-if7zjxeioy5pg), [Syn Pro](https://aws.amazon.com/marketplace/pp/prodview-d7vt6ap2jhvfg)) | 2025 | 32,768 | カラクリ, Upstage | AWS Marketplace (SageMaker) |
+| [tsuzumi](https://www.nttdata.com/global/ja/news/topics/2024/112000/)<br>([tsuzumi-7b](https://ai.azure.com/catalog/models/tsuzumi-7b), [tsuzumi 2](https://marketplace.microsoft.com/en-us/product/1681106214127.nttdata-tsuzumi-2-instruct-offer)) | 2025 | | NTT | Microsoft Foundry |
+| [LHTM-OPT](https://aws.amazon.com/marketplace/pp/prodview-nw62wpreit442) | 2024 | | オルツ | AWS Marketplace (SageMaker) |
+| [AIのべりすと](https://ai-novel.com/account_api.php) | 2021 | 2,400 ~ 8,192 | Bit192 | 独自 |
+
+<a id="api-based-translation"></a>
+### 翻訳
+
+|    | 公開年 | 対応言語 | 入力で扱える長さ | 開発元 | プラットフォーム |
+|:---|:---:|:---:|:---:|:---:|:---:|
+| [PLaMo 3 Translate](https://www.preferred.jp/ja/news/pr20261208) | **2026** | 53言語 | | Preferred Networks | 独自 |
+| [Sarashina3.2 translate](https://www.sbintuitions.co.jp/blog/entry/2026/11/05/163543) | **2026** | 日英 | 5,000文字 | SB Intuitions | 独自 |
+
+<a id="api-based-embeddings"></a>
+### 埋め込み・リランク
+
+|    | 公開年 | 種類 | 入力で扱える<br>トークン数 | 開発元 | プラットフォーム |
+|:---|:---:|:---:|:---:|:---:|:---:|
+| [Sarashina3 embedding](https://www.sbintuitions.co.jp/news/press/20261013_01/) | **2026** | 埋め込み | 8,000 | SB Intuitions | 独自, Cloud PF Type A |
+| [Sarashina3 rerank](https://www.sbintuitions.co.jp/news/press/20261013_01/) | **2026** | リランク | 8,000 | SB Intuitions | 独自, Cloud PF Type A |
+
+<a id="api-based-speech"></a>
+### 音声
+
+|    | 公開年 | 種類 | 入力で扱える長さ | 開発元 | プラットフォーム |
+|:---|:---:|:---:|:---:|:---:|:---:|
+| [Sarashina3.2 ASR](https://www.sbintuitions.co.jp/blog/entry/2026/11/20/131721) | **2026** | 音声認識 | 60秒 | SB Intuitions | 独自 |
+| [Sarashina3.2 TTS](https://docs.sarashina.ai/models) | **2026** | 音声合成 | 700文字 | SB Intuitions | 独自 |
+
+<a id="api-based-guardrails"></a>
+### 安全性判定（ガードレール）
+
+|    | 公開年 | 入力で扱える<br>トークン数 | 開発元 | プラットフォーム |
+|:---|:---:|:---:|:---:|:---:|
+| [Sarashina3 guard](https://www.sbintuitions.co.jp/news/press/20261013_01/) | **2026** | 64k | SB Intuitions | 独自, Cloud PF Type A |
 
 <a id="benchmark-suites"></a>
 ## 日本語LLM評価ベンチマーク/データセットまとめ

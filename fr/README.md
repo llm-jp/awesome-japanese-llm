@@ -335,19 +335,6 @@ Modèles entraînés spécifiquement pour la traduction. En règle générale, c
 | [CAT-Translate-0.8b](https://huggingface.co/cyberagent/CAT-Translate-0.8b) | 2025 | Sarashina2.2 (**0.8b**) | Japonais–anglais | SFT : en deux étapes, sur des corpus parallèles synthétisés par des LLM à partir de données monolingues<br>RL : Multi-Objective GRPO<br>(entraîné avec LoRA) | CyberAgent | MIT |
 | [LFM2-350M-ENJP-MT](https://huggingface.co/LiquidAI/LFM2-350M-ENJP-MT) | 2025 | LFM2 (**350m**) | Japonais–anglais | Fine-tuning pour la traduction bidirectionnelle japonais–anglais (données d'entraînement non divulguées) | Liquid AI | LFM Open License v1.0 |
 
-<a id="api-based-models"></a>
-### Modèles basés sur des API
-
-|    | Année de sortie |  Longueur Maximale du Contexte | Développeur  | Plateforme |
-|:---|:---:|:---:|:---:|:---:|
-| [Sarashina](https://www.sbintuitions.co.jp/news/press/20261013_01/)<br>([Sarashina3 mini](https://www.sbintuitions.co.jp/blog/entry/2026/06/30/100000), [Sarashina3 nano](https://www.sbintuitions.co.jp/blog/entry/2026/06/30/100000)) | **2026** | | SB Intuitions | self-owned, Cloud PF Type A |
-| [Sakana Namazu](https://sakana.ai/namazu/)<br>([sakana-namazu](https://console.sakana.ai/models?model=sakana-namazu)) | **2026** | 262,144 | Sakana AI | self-owned |
-| [Syn](https://www.upstage.ai/news/introducing-upstage-japan)<br>([Syn](https://aws.amazon.com/marketplace/pp/prodview-if7zjxeioy5pg), [Syn Pro](https://aws.amazon.com/marketplace/pp/prodview-d7vt6ap2jhvfg)) | 2025 | 32,768 | KARAKURI, Upstage | AWS Marketplace (SageMaker) |
-| [tsuzumi](https://www.nttdata.com/global/ja/news/topics/2024/112000/)<br>([tsuzumi-7b](https://ai.azure.com/catalog/models/tsuzumi-7b), [tsuzumi 2](https://marketplace.microsoft.com/en-us/product/1681106214127.nttdata-tsuzumi-2-instruct-offer)) | 2025 | | NTT | Microsoft Foundry |
-| [PLaMo API](https://plamo.preferredai.jp/api) | 2024 | 32,768 | Preferred Networks | self-owned |
-| [LHTM-OPT](https://aws.amazon.com/marketplace/pp/prodview-nw62wpreit442) | 2024 | | alt Inc. | AWS Marketplace (SageMaker) |
-| [AI Novelist](https://ai-novel.com/account_api.php) | 2021 | 2,400 ~ 8,192 | Bit192 | self-owned |
-
 <a id="autoencoding"></a>
 ## Modèles encodeur
 
@@ -633,6 +620,55 @@ Modèles entraînés spécifiquement pour la traduction. En règle générale, c
 |    | Année de sortie |  Architecture  |  Données d'entraînement  |  Développeur  | Licence |
 |:---|:---:|:---:|:---:|:---:|:---:|
 | [Japanese MULAN](https://huggingface.co/line-corporation/japanese-mulan-base)<br>([japanese-mulan-base](https://huggingface.co/line-corporation/japanese-mulan-base)) | 2025 | MULAN (AST + GLuCoSE) | ~20k paires musique-texte internes | LY Corporation | Apache 2.0 |
+
+<a id="api-based-models"></a>
+## Modèles basés sur des API
+
+Modèles proposés par leurs développeurs via une API, regroupés par usage.
+
+<a id="api-based-text-generation"></a>
+### Génération de texte
+
+|    | Année de sortie | Longueur Maximale du Contexte | Développeur | Plateforme |
+|:---|:---:|:---:|:---:|:---:|
+| [Sarashina](https://www.sbintuitions.co.jp/news/press/20261013_01/)<br>([Sarashina3.2 mini thinking](https://www.sbintuitions.co.jp/blog/entry/2026/10/29/133000), [Sarashina3.2v nano thinking](https://www.sbintuitions.co.jp/blog/entry/2026/12/03/123347), [Sarashina3 nano](https://www.sbintuitions.co.jp/blog/entry/2026/06/30/100000)) | **2026** | 128k<br>(Sarashina3.2v nano thinking: 32k) | SB Intuitions | self-owned, Cloud PF Type A |
+| [Sakana Namazu](https://sakana.ai/namazu/)<br>([sakana-namazu](https://console.sakana.ai/models?model=sakana-namazu)) | **2026** | 262,144 | Sakana AI | self-owned |
+| [PLaMo API](https://plamo.preferredai.jp/api)<br>([PLaMo 3.0 Prime](https://www.preferred.jp/ja/news/pr20260622), [PLaMo 3.1 Prime](https://www.preferred.jp/ja/news/pr20261027)) | **2026** | 256k (PLaMo 3.0 Prime) | Preferred Networks | self-owned |
+| [Syn](https://www.upstage.ai/news/introducing-upstage-japan)<br>([Syn](https://aws.amazon.com/marketplace/pp/prodview-if7zjxeioy5pg), [Syn Pro](https://aws.amazon.com/marketplace/pp/prodview-d7vt6ap2jhvfg)) | 2025 | 32,768 | KARAKURI, Upstage | AWS Marketplace (SageMaker) |
+| [tsuzumi](https://www.nttdata.com/global/ja/news/topics/2024/112000/)<br>([tsuzumi-7b](https://ai.azure.com/catalog/models/tsuzumi-7b), [tsuzumi 2](https://marketplace.microsoft.com/en-us/product/1681106214127.nttdata-tsuzumi-2-instruct-offer)) | 2025 | | NTT | Microsoft Foundry |
+| [LHTM-OPT](https://aws.amazon.com/marketplace/pp/prodview-nw62wpreit442) | 2024 | | alt Inc. | AWS Marketplace (SageMaker) |
+| [AI Novelist](https://ai-novel.com/account_api.php) | 2021 | 2,400 ~ 8,192 | Bit192 | self-owned |
+
+<a id="api-based-translation"></a>
+### Traduction
+
+|    | Année de sortie | Langues | Longueur maximale d'entrée | Développeur | Plateforme |
+|:---|:---:|:---:|:---:|:---:|:---:|
+| [PLaMo 3 Translate](https://www.preferred.jp/ja/news/pr20261208) | **2026** | 53 langues | | Preferred Networks | self-owned |
+| [Sarashina3.2 translate](https://www.sbintuitions.co.jp/blog/entry/2026/11/05/163543) | **2026** | Japonais–anglais | 5 000 caractères | SB Intuitions | self-owned |
+
+<a id="api-based-embeddings"></a>
+### Plongements et reclassement
+
+|    | Année de sortie | Type | Longueur maximale d'entrée (tokens) | Développeur | Plateforme |
+|:---|:---:|:---:|:---:|:---:|:---:|
+| [Sarashina3 embedding](https://www.sbintuitions.co.jp/news/press/20261013_01/) | **2026** | Plongement | 8,000 | SB Intuitions | self-owned, Cloud PF Type A |
+| [Sarashina3 rerank](https://www.sbintuitions.co.jp/news/press/20261013_01/) | **2026** | Reclassement | 8,000 | SB Intuitions | self-owned, Cloud PF Type A |
+
+<a id="api-based-speech"></a>
+### Parole
+
+|    | Année de sortie | Type | Longueur maximale d'entrée | Développeur | Plateforme |
+|:---|:---:|:---:|:---:|:---:|:---:|
+| [Sarashina3.2 ASR](https://www.sbintuitions.co.jp/blog/entry/2026/11/20/131721) | **2026** | Reconnaissance vocale | 60 secondes | SB Intuitions | self-owned |
+| [Sarashina3.2 TTS](https://docs.sarashina.ai/models) | **2026** | Synthèse vocale | 700 caractères | SB Intuitions | self-owned |
+
+<a id="api-based-guardrails"></a>
+### Classification de sécurité (garde-fous)
+
+|    | Année de sortie | Longueur maximale d'entrée (tokens) | Développeur | Plateforme |
+|:---|:---:|:---:|:---:|:---:|
+| [Sarashina3 guard](https://www.sbintuitions.co.jp/news/press/20261013_01/) | **2026** | 64k | SB Intuitions | self-owned, Cloud PF Type A |
 
 <a id="benchmark-suites"></a>
 ## Standard d'évaluation pour les LLM en japonais

@@ -17,7 +17,9 @@ paths:
 
 # 「APIとして提供されているモデル」 Table
 
-Columns: `モデル | 公開年 | 入出力で扱えるトークン数 | 開発元 | プラットフォーム`. This table has no parameter-size column, so the rules above about size ordering do not apply.
+This is a top-level `##` section (placed after 音楽言語モデル, before the benchmarks), split by use case into `###` subsections: テキスト生成 / 翻訳 / 埋め込み・リランク / 音声 / 安全性判定（ガードレール）. Put an API-only model in the subsection that matches its use, not in the open-weight model sections. Add a new subsection (with an `api-based-*` anchor, in all three languages) only when no existing one fits.
+
+Columns of the テキスト生成 table: `モデル | 公開年 | 入出力で扱えるトークン数 | 開発元 | プラットフォーム`. The other subsections add a column for what distinguishes their rows (対応言語 / 種類) and state the input limit in the unit the developer documents (tokens, characters, seconds). These tables have no parameter-size column, so the rules above about size ordering do not apply. The rules below apply to every subsection.
 
 - **Ordering**: by 公開年, **descending** (newest first). Within the same year, keep the existing relative order of rows.
 - **One row per model series, not per version.** A new generation of a series already listed (e.g., tsuzumi → tsuzumi 2) goes into the **existing row** as an additional parenthesized link, following the `[series](announcement)<br>([variant](link), [variant](link))` pattern used by Syn / Syn Pro. Do NOT add a second row for it.
