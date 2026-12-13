@@ -652,7 +652,7 @@ Modèles proposés par leurs développeurs via une API, regroupés par usage.
 
 |    | Année de sortie | Type | Longueur maximale d'entrée (tokens) | Développeur | Plateforme |
 |:---|:---:|:---:|:---:|:---:|:---:|
-| [Sarashina3 embedding](https://www.sbintuitions.co.jp/news/press/20261013_01/) | **2026** | Plongement | 8,000 | SB Intuitions | self-owned, Cloud PF Type A |
+| [Sarashina3 embedding](https://www.sbintuitions.co.jp/blog/entry/2026/07/02/101054) | **2026** | Plongement | 8,000 | SB Intuitions | self-owned, Cloud PF Type A |
 | [Sarashina3 rerank](https://www.sbintuitions.co.jp/news/press/20261013_01/) | **2026** | Reclassement | 8,000 | SB Intuitions | self-owned, Cloud PF Type A |
 
 <a id="api-based-speech"></a>
@@ -662,6 +662,8 @@ Modèles proposés par leurs développeurs via une API, regroupés par usage.
 |:---|:---:|:---:|:---:|:---:|:---:|
 | [Sarashina3.2 ASR](https://www.sbintuitions.co.jp/blog/entry/2026/11/20/131721) | **2026** | Reconnaissance vocale | 60 secondes | SB Intuitions | self-owned |
 | [Sarashina3.2 TTS](https://docs.sarashina.ai/models) | **2026** | Synthèse vocale | 700 caractères | SB Intuitions | self-owned |
+| [Shisa Real-time ASR API](https://prtimes.jp/main/html/rd/p/000000043.000111581.html)<br>(shisa-realtime-asr) | **2026** | Reconnaissance vocale | | Shisa.AI | self-owned |
+| [Kotoba API](https://prtimes.jp/main/html/rd/p/000000005.000151406.html)<br>([kotoba-stt](https://fal.ai/models/kotoba-technologies/kotoba-stt/v1/speech-to-text/api), [kotoba-streaming-stt](https://fal.ai/models/kotoba-technologies/kotoba-streaming-stt/v1/speech-to-text/api), [kotoba-sts](https://fal.ai/models/kotoba-technologies/kotoba-sts/v1/speech-to-speech/api)) | **2026** | Reconnaissance vocale, traduction vocale | 120 secondes (kotoba-stt) | Kotoba Technologies | self-owned, fal, AWS Marketplace (SageMaker) |
 
 <a id="api-based-guardrails"></a>
 ### Classification de sécurité (garde-fous)
@@ -669,6 +671,7 @@ Modèles proposés par leurs développeurs via une API, regroupés par usage.
 |    | Année de sortie | Longueur maximale d'entrée (tokens) | Développeur | Plateforme |
 |:---|:---:|:---:|:---:|:---:|
 | [Sarashina3 guard](https://www.sbintuitions.co.jp/news/press/20261013_01/) | **2026** | 64k | SB Intuitions | self-owned, Cloud PF Type A |
+| [chakoshi](https://www.ntt.com/about-us/press-releases/news/article/2025/0219.html) | 2025 | | NTT Communications | self-owned |
 
 <a id="benchmark-suites"></a>
 ## Standard d'évaluation pour les LLM en japonais

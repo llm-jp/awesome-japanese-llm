@@ -652,7 +652,7 @@
 
 |    | 公開年 | 種類 | 入力で扱える<br>トークン数 | 開発元 | プラットフォーム |
 |:---|:---:|:---:|:---:|:---:|:---:|
-| [Sarashina3 embedding](https://www.sbintuitions.co.jp/news/press/20261013_01/) | **2026** | 埋め込み | 8,000 | SB Intuitions | 独自, Cloud PF Type A |
+| [Sarashina3 embedding](https://www.sbintuitions.co.jp/blog/entry/2026/07/02/101054) | **2026** | 埋め込み | 8,000 | SB Intuitions | 独自, Cloud PF Type A |
 | [Sarashina3 rerank](https://www.sbintuitions.co.jp/news/press/20261013_01/) | **2026** | リランク | 8,000 | SB Intuitions | 独自, Cloud PF Type A |
 
 <a id="api-based-speech"></a>
@@ -662,6 +662,8 @@
 |:---|:---:|:---:|:---:|:---:|:---:|
 | [Sarashina3.2 ASR](https://www.sbintuitions.co.jp/blog/entry/2026/11/20/131721) | **2026** | 音声認識 | 60秒 | SB Intuitions | 独自 |
 | [Sarashina3.2 TTS](https://docs.sarashina.ai/models) | **2026** | 音声合成 | 700文字 | SB Intuitions | 独自 |
+| [Shisa Real-time ASR API](https://prtimes.jp/main/html/rd/p/000000043.000111581.html)<br>(shisa-realtime-asr) | **2026** | 音声認識 | | Shisa.AI | 独自 |
+| [Kotoba API](https://prtimes.jp/main/html/rd/p/000000005.000151406.html)<br>([kotoba-stt](https://fal.ai/models/kotoba-technologies/kotoba-stt/v1/speech-to-text/api), [kotoba-streaming-stt](https://fal.ai/models/kotoba-technologies/kotoba-streaming-stt/v1/speech-to-text/api), [kotoba-sts](https://fal.ai/models/kotoba-technologies/kotoba-sts/v1/speech-to-speech/api)) | **2026** | 音声認識, 音声翻訳 | 120秒 (kotoba-stt) | Kotoba Technologies | 独自, fal, AWS Marketplace (SageMaker) |
 
 <a id="api-based-guardrails"></a>
 ### 安全性判定（ガードレール）
@@ -669,6 +671,7 @@
 |    | 公開年 | 入力で扱える<br>トークン数 | 開発元 | プラットフォーム |
 |:---|:---:|:---:|:---:|:---:|
 | [Sarashina3 guard](https://www.sbintuitions.co.jp/news/press/20261013_01/) | **2026** | 64k | SB Intuitions | 独自, Cloud PF Type A |
+| [chakoshi](https://www.ntt.com/about-us/press-releases/news/article/2025/0219.html) | 2025 | | NTTコミュニケーションズ | 独自 |
 
 <a id="benchmark-suites"></a>
 ## 日本語LLM評価ベンチマーク/データセットまとめ
