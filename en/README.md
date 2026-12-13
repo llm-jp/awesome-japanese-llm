@@ -663,7 +663,7 @@ Models that developers offer through an API, grouped by use case.
 | [Sarashina3.2 ASR](https://www.sbintuitions.co.jp/blog/entry/2026/11/20/131721) | **2026** | Speech recognition | 60 seconds | SB Intuitions | self-owned |
 | [Sarashina3.2 TTS](https://docs.sarashina.ai/models) | **2026** | Speech synthesis | 700 characters | SB Intuitions | self-owned |
 | [Shisa Real-time ASR API](https://prtimes.jp/main/html/rd/p/000000043.000111581.html)<br>(shisa-realtime-asr) | **2026** | Speech recognition | | Shisa.AI | self-owned |
-| [Kotoba API](https://prtimes.jp/main/html/rd/p/000000005.000151406.html)<br>([kotoba-stt](https://fal.ai/models/kotoba-technologies/kotoba-stt/v1/speech-to-text/api), [kotoba-streaming-stt](https://fal.ai/models/kotoba-technologies/kotoba-streaming-stt/v1/speech-to-text/api), [kotoba-sts](https://fal.ai/models/kotoba-technologies/kotoba-sts/v1/speech-to-speech/api)) | **2026** | Speech recognition, speech translation | 120 seconds (kotoba-stt) | Kotoba Technologies | self-owned, fal, AWS Marketplace (SageMaker) |
+| [Kotoba API](https://prtimes.jp/main/html/rd/p/000000005.000151406.html)<br>([kotoba-stt](https://fal.ai/models/kotoba-technologies/kotoba-stt/v1/speech-to-text/api), [kotoba-streaming-stt](https://fal.ai/models/kotoba-technologies/kotoba-streaming-stt/v1/speech-to-text/api), [kotoba-sts](https://fal.ai/models/kotoba-technologies/kotoba-sts/v1/speech-to-speech/api)) | **2026** | Speech recognition, speech translation | 500 MiB (kotoba-stt)<br>(URL input: 120 seconds) | Kotoba Technologies | self-owned, fal, AWS Marketplace (SageMaker) |
 
 <a id="api-based-guardrails"></a>
 ### Safety Classification (Guardrails)
