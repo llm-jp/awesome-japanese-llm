@@ -71,7 +71,7 @@ export default defineConfig({
       lang: 'ja-JP',
       themeConfig: {
         nav: [
-          { text: 'LLM 勉強会', link: 'https://llm-jp.nii.ac.jp/' },
+          { text: 'LLM 勉強会', link: 'https://llmc.nii.ac.jp/llm-jp/' },
         ],
         outlineTitle: '目次',
       }
@@ -81,7 +81,7 @@ export default defineConfig({
       lang: 'en-US',
       themeConfig: {
         nav: [
-          { text: 'About Us', link: 'https://llm-jp.nii.ac.jp/en/' },
+          { text: 'About Us', link: 'https://llmc.nii.ac.jp/en/llm-jp/' },
         ]
       },
       link: '/en'
@@ -91,7 +91,7 @@ export default defineConfig({
       lang: 'fr-FR',
       themeConfig: {
         nav: [
-          { text: 'About Us', link: 'https://llm-jp.nii.ac.jp/en/' },
+          { text: 'About Us', link: 'https://llmc.nii.ac.jp/en/llm-jp/' },
         ],
         outlineTitle: 'Table des matières',
       },
