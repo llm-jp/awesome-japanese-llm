@@ -603,6 +603,7 @@
 |:---|:---:|:---:|:---:|:---:|:---:|
 | [NEST-Ja](https://huggingface.co/sbintuitions/nest-ja-0.1b)<br>([**0.1b**](https://huggingface.co/sbintuitions/nest-ja-0.1b), [**0.6b**](https://huggingface.co/sbintuitions/nest-ja-0.6b)) | **2026** | NEST (FastConformer) | ReazonSpeech v2.0 | SB Intuitions | MIT |
 | [Semantic-DACVAE-Japanese-32dim](https://huggingface.co/Aratako/Semantic-DACVAE-Japanese-32dim)<br>([128dim](https://huggingface.co/Aratako/Semantic-DACVAE-Japanese)) | **2026** | Audio VAE (DACVAE + Semantic-VAE) | 不明 | 個人 ([Chihiro Arata](https://scholar.google.com/citations?user=HqP5xK4AAAAJ&hl=ja)) | MIT |
+| [Semantic-DACVAE-Japanese-32dim-Distilled-Decoder](https://engineering.dena.com/blog/2026/12/irodori-decoder-distill/)<br>([w768-48k](https://huggingface.co/dena-ai/Semantic-DACVAE-Japanese-32dim-Distilled-Decoder/tree/main/w768-48k), [w768-24k](https://huggingface.co/dena-ai/Semantic-DACVAE-Japanese-32dim-Distilled-Decoder/tree/main/w768-24k), [w384-48k](https://huggingface.co/dena-ai/Semantic-DACVAE-Japanese-32dim-Distilled-Decoder/tree/main/w384-48k), [w384-24k](https://huggingface.co/dena-ai/Semantic-DACVAE-Japanese-32dim-Distilled-Decoder/tree/main/w384-24k)) | **2026** | Audio VAE decoder (DACVAE)<br>(w768: **19.1m**, w384: 6.2m) | [Irodori-TTS v4.1-Small](https://huggingface.co/Aratako/Irodori-TTS-v4.1-Small) が生成した潜在表現（実音声は目標に不使用） | DeNA | MIT[^36] |
 | [くしなだ](https://www.aist.go.jp/aist_j/press_release/pr2025/pr20250310/pr20250310.html)<br>([base](https://huggingface.co/imprt/kushinada-hubert-base), [large](https://huggingface.co/imprt/kushinada-hubert-large)) | 2025 | HuBERT | 約6万時間の日本語テレビ放送音声 | 産総研 知的メディア処理研究チーム | Apache 2.0 |
 | [Reazon HuBERT](https://huggingface.co/reazon-research/japanese-hubert-base-k2)<br>([base-k2](https://huggingface.co/reazon-research/japanese-hubert-base-k2)) | 2025 | HuBERT | ReazonSpeech | レアゾン・ホールディングス | Apache 2.0 |
 | [東大HuBERT](https://huggingface.co/sarulab-speech/hubert-base-jtube)<br>([base-jtube](https://huggingface.co/sarulab-speech/hubert-base-jtube)) | 2024 | HuBERT | JTubeSpeech | 東大 猿渡・高道研 | MIT |
@@ -902,3 +903,5 @@
 [^34]: LLM-jp の公式リリースではなく、中間的な実験チェックポイントとして公開されている（OSAI (Open Source AI) としての公開でもない）。モデルカードによれば、`reasoning_effort="medium"` で推論したときにのみ高い性能が出るとされ、`low` や `high` では性能が下がる。
 
 [^35]: アダプター自体は Apache 2.0 で公開されているが、ベースモデルの Gemma 2 と組み合わせて使う場合は [Gemma Terms of Use](https://ai.google.dev/gemma/terms) と [Prohibited Use Policy](https://ai.google.dev/gemma/prohibited_use_policy) が適用される。
+
+[^36]: ライセンスとは別に、モデルカード上では法令や他者の権利を侵害する用途を禁止しており、Irodori-TTS と組み合わせて使用する場合は同モデルの倫理的な利用制限も適用される。
