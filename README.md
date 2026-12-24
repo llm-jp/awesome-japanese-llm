@@ -579,6 +579,10 @@
 <a id="speech-synthesis"></a>
 ### 音声合成 (TTS)
 
+#### スクラッチ学習モデル
+
+※日本語で一から学習されたモデルのほか、それらを組み合わせたり追加学習したりして構築されたモデルも含みます
+
 |    | 公開年 |  アーキテクチャ  |  学習コーパス  |  開発元  | ライセンス |
 |:---|:---:|:---:|:---:|:---:|:---:|
 | [Irodori-TTS](https://github.com/Aratako/Irodori-TTS)<br>([v4-Large](https://huggingface.co/Aratako/Irodori-TTS-v4-Large))[^32] | **2026** | Flow Matching TTS (RF-DiT)<br>(**3.29b**; T5Gemma 2 エンコーダ) | 不明 | 個人 ([Chihiro Arata](https://scholar.google.com/citations?user=HqP5xK4AAAAJ&hl=ja)) | Gemma Terms of Use |
@@ -588,6 +592,12 @@
 | [Irodori-TTS-v4.1-Small-PDD](https://engineering.dena.com/blog/2026/12/irodori-tts-pdd-distillation/)<br>([4-step](https://huggingface.co/dena-ai/Irodori-TTS-v4.1-Small-PDD-4step), [2-step](https://huggingface.co/dena-ai/Irodori-TTS-v4.1-Small-PDD-2step)) | **2026** | Flow Matching TTS (RF-DiT)<br>(PDD 蒸留: 4/2 ステップ, **766m**) | data-free 蒸留（音声データは学習に不使用） | DeNA | MIT[^37] |
 | [Sarashina2.2-TTS](https://github.com/sbintuitions/sarashina2.2-tts)<br>([sarashina2.2-tts](https://huggingface.co/sbintuitions/sarashina2.2-tts)) | **2026** | Sarashina2.2 ベースのTTS (**0.8b**)<br>(CosyVoice + HiFT-GAN) | 適法に取得した音声データ（正規購入音源、公開音声アーカイブ、国内法に準拠して収集したデータ） | SB Intuitions | Sarashina Model NonCommercial License |
 | [KABURI-TTS](https://github.com/llm-jp/kaburi-tts)<br>([kaburi-tts](https://huggingface.co/llm-jp/kaburi-tts)) | **2026** | Irodori-TTS-500M-v2 ベースの対話TTS (**0.5b**)<br>(RF-DiT + DACVAE) | LLM-jp-Zoom1 | 大規模言語モデル研究開発センター | Apache 2.0[^31] |
+
+#### 海外モデルに日本語で追加学習を行ったモデル
+
+|    | 公開年 |  ベースモデル  |  学習コーパス  |  開発元  | ライセンス |
+|:---|:---:|:---:|:---:|:---:|:---:|
+| [LongTail-TTS](https://pub.sakana.ai/j-tts/)<br>([longtail-tts](https://huggingface.co/SakanaAI/longtail-tts)) | **2026** | Qwen3-TTS-12Hz-1.7B-Base ベースのTTS (**1.9b**) | 日本語の実音声, HTR Dataset（ルビ付き教師モデルで合成した音声 13.9 万時間） | Sakana AI | Sakana AI LongTail-TTS Non-Commercial License |
 
 <a id="speech-foundation"></a>
 ### 音声基盤モデル・音声対話

@@ -579,6 +579,10 @@ Models trained specifically for translation. As a rule, this list does not inclu
 <a id="speech-synthesis"></a>
 ### Text-to-Speech (TTS)
 
+#### Models built from scratch
+
+*Includes models trained from scratch on Japanese data, as well as models built by combining or further fine-tuning such models.*
+
 |    | Release Year |  Architecture  |  Training Data  |  Developer  | License |
 |:---|:---:|:---:|:---:|:---:|:---:|
 | [Irodori-TTS](https://github.com/Aratako/Irodori-TTS)<br>([v4-Large](https://huggingface.co/Aratako/Irodori-TTS-v4-Large))[^32] | **2026** | Flow Matching TTS (RF-DiT)<br>(**3.29b**; T5Gemma 2 encoder) | Undisclosed | Individual ([Chihiro Arata](https://scholar.google.com/citations?user=HqP5xK4AAAAJ&hl=ja)) | Gemma Terms of Use |
@@ -588,6 +592,12 @@ Models trained specifically for translation. As a rule, this list does not inclu
 | [Irodori-TTS-v4.1-Small-PDD](https://engineering.dena.com/blog/2026/12/irodori-tts-pdd-distillation/)<br>([4-step](https://huggingface.co/dena-ai/Irodori-TTS-v4.1-Small-PDD-4step), [2-step](https://huggingface.co/dena-ai/Irodori-TTS-v4.1-Small-PDD-2step)) | **2026** | Flow Matching TTS (RF-DiT)<br>(PDD distillation: 4/2 steps, **766m**) | Data-free distillation (no speech data used for training) | DeNA | MIT[^37] |
 | [Sarashina2.2-TTS](https://github.com/sbintuitions/sarashina2.2-tts)<br>([sarashina2.2-tts](https://huggingface.co/sbintuitions/sarashina2.2-tts)) | **2026** | TTS built on Sarashina2.2 (**0.8b**)<br>(CosyVoice + HiFT-GAN) | Legally obtained audio data (purchased sources, public speech archives, and data collected in compliance with applicable domestic laws) | SB Intuitions | Sarashina Model NonCommercial License |
 | [KABURI-TTS](https://github.com/llm-jp/kaburi-tts)<br>([kaburi-tts](https://huggingface.co/llm-jp/kaburi-tts)) | **2026** | Conversational TTS built on Irodori-TTS-500M-v2 (**0.5b**)<br>(RF-DiT + DACVAE) | LLM-jp-Zoom1 | Research and Development Center for Large Language Models | Apache 2.0[^31] |
+
+#### Models built off non-Japanese TTS models
+
+|    | Release Year |  Base Model  |  Training Data  |  Developer  | License |
+|:---|:---:|:---:|:---:|:---:|:---:|
+| [LongTail-TTS](https://pub.sakana.ai/j-tts/)<br>([longtail-tts](https://huggingface.co/SakanaAI/longtail-tts)) | **2026** | TTS built on Qwen3-TTS-12Hz-1.7B-Base (**1.9b**) | Japanese real speech, HTR Dataset (139k hours of speech synthesized with a ruby-guided teacher model) | Sakana AI | Sakana AI LongTail-TTS Non-Commercial License |
 
 <a id="speech-foundation"></a>
 ### Speech Foundation Models / Spoken Dialogue

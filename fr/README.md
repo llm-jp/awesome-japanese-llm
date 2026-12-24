@@ -579,6 +579,10 @@ Modèles entraînés spécifiquement pour la traduction. En règle générale, c
 <a id="speech-synthesis"></a>
 ### Synthèse vocale (TTS)
 
+#### Modèles développés à partir de zéro
+
+*Inclut les modèles entraînés à partir de zéro sur des données japonaises, ainsi que les modèles construits en combinant ou en affinant davantage de tels modèles.*
+
 |    | Année de sortie |  Architecture  |  Données d'entraînement  |  Développeur  | Licence |
 |:---|:---:|:---:|:---:|:---:|:---:|
 | [Irodori-TTS](https://github.com/Aratako/Irodori-TTS)<br>([v4-Large](https://huggingface.co/Aratako/Irodori-TTS-v4-Large))[^32] | **2026** | TTS par Flow Matching (RF-DiT)<br>(**3.29b**; encodeur T5Gemma 2) | Non divulgué | Individuel ([Chihiro Arata](https://scholar.google.com/citations?user=HqP5xK4AAAAJ&hl=ja)) | Gemma Terms of Use |
@@ -588,6 +592,12 @@ Modèles entraînés spécifiquement pour la traduction. En règle générale, c
 | [Irodori-TTS-v4.1-Small-PDD](https://engineering.dena.com/blog/2026/12/irodori-tts-pdd-distillation/)<br>([4-step](https://huggingface.co/dena-ai/Irodori-TTS-v4.1-Small-PDD-4step), [2-step](https://huggingface.co/dena-ai/Irodori-TTS-v4.1-Small-PDD-2step)) | **2026** | TTS Flow Matching (RF-DiT)<br>(distillation PDD : 4/2 étapes, **766m**) | Distillation data-free (aucune donnée audio utilisée pour l'entraînement) | DeNA | MIT[^37] |
 | [Sarashina2.2-TTS](https://github.com/sbintuitions/sarashina2.2-tts)<br>([sarashina2.2-tts](https://huggingface.co/sbintuitions/sarashina2.2-tts)) | **2026** | TTS basé sur Sarashina2.2 (**0.8b**)<br>(CosyVoice + HiFT-GAN) | Données audio obtenues légalement (sources achetées, archives vocales publiques et données collectées conformément aux lois nationales applicables) | SB Intuitions | Sarashina Model NonCommercial License |
 | [KABURI-TTS](https://github.com/llm-jp/kaburi-tts)<br>([kaburi-tts](https://huggingface.co/llm-jp/kaburi-tts)) | **2026** | TTS conversationnel basé sur Irodori-TTS-500M-v2 (**0.5b**)<br>(RF-DiT + DACVAE) | LLM-jp-Zoom1 | Centre de recherche et développement pour les grands modèles de langage | Apache 2.0[^31] |
+
+#### Modèles développés à partir de modèles TTS non-japonais
+
+|    | Année de sortie |  Modèle de base  |  Données d'entraînement  |  Développeur  |  Licence |
+|:---|:---:|:---:|:---:|:---:|:---:|
+| [LongTail-TTS](https://pub.sakana.ai/j-tts/)<br>([longtail-tts](https://huggingface.co/SakanaAI/longtail-tts)) | **2026** | TTS basé sur Qwen3-TTS-12Hz-1.7B-Base (**1.9b**) | Parole réelle japonaise, HTR Dataset (139 000 heures de parole synthétisée avec un modèle enseignant guidé par rubis) | Sakana AI | Sakana AI LongTail-TTS Non-Commercial License |
 
 <a id="speech-foundation"></a>
 ### Modèles de base de la parole / Dialogue oral
