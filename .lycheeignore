@@ -45,3 +45,6 @@ https?://local-politics\.jp/.*
 
 # J-STAGE (intermittent 502 for bot access)
 https?://www\.jstage\.jst\.go\.jp/.*
+
+# NTT (blocks bot / datacenter access with 403)
+https?://www\.ntt\.com/.*
