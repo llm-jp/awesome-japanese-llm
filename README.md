@@ -606,6 +606,7 @@
 |    | 公開年 |  アーキテクチャ  |  学習コーパス  |  開発元  | ライセンス |
 |:---|:---:|:---:|:---:|:---:|:---:|
 | [LLM-jp-Moshi](https://llm-jp.github.io/llm-jp-moshi/v1.1/)<br>([v1.1-base](https://huggingface.co/llm-jp/llm-jp-moshi-v1.1-base), [v1.1-topic-prompted](https://huggingface.co/llm-jp/llm-jp-moshi-v1.1-topic-prompted), [v1](https://huggingface.co/llm-jp/llm-jp-moshi-v1)) | **2026** | Transformerベースのテキスト・音声基盤モデル (Moshi) | 事前学習: J-CHAT（約69,000時間）<br>追加学習: LLM-jp-Zoom1（約1,000時間）, 日本語合成対話コーパス（15話題，約4,000時間; v1.1 のみ） | 大規模言語モデル研究開発センター | Apache 2.0 |
+| [LLM-jp-Live](https://llmc.nii.ac.jp/topics/20261225-2/)<br>([v1](https://huggingface.co/llm-jp/llm-jp-live-v1)) | **2026** | LLM-jp-4-8B-Instruct ベースの全二重音声対話モデル (**0.96b**; 土台の LLM・Whisper・Mimi は固定)<br>(Whisper large-v3 + Mimi + Depth Transformer) | SFT: ReazonSpeech（5,000時間）, 合成音声の指示・質問応答（4,040時間）, 合成音声の複数ターン対話（約320万対話）, 合成 full-duplex 対話（8,770時間 + 5,378時間）, LLM-jp-Zoom1（167時間）<br>RL: 話すタイミング（約30.6万場面） | 大規模言語モデル研究開発センター | Apache 2.0[^39] |
 | [J-Moshi](https://github.com/nu-dialogue/j-moshi)<br>([j-moshi](https://huggingface.co/nu-dialogue/j-moshi), [j-moshi-ext](https://huggingface.co/nu-dialogue/j-moshi-ext)) | 2025 | Transformerベースのテキスト・音声基盤モデル (Moshi) | 音声対話コーパス（J-CHAT, 日本語Callhome, CSJ, 旅行代理店対話コーパス, 独自の雑談対話コーパス, 独自の相談対話コーパス）, テキスト対話コーパス（日本語PersonaChat, 日本語EmpatheticDialogues, 日本語日常対話コーパス, RealPersonaChat） | 名大 東中研 | CC BY-NC 4.0 |
 | [Haru-4B](https://blog.higurashi.ai/melte/haru4b-ja/)<br>([Haru-4B](https://huggingface.co/higurashi-ai/Haru-4B)) | **2026** | Qwen3.5-4B ベースの全二重テキスト・音声基盤モデル<br>(VibeVoice 音響トークナイザ + MeanFlow ヘッド) | 事前学習: 160以上の言語にわたる計4,000万時間以上の実音声<br>全二重事前学習: FastDialogueSidon で話者ごとに分離した1,300万時間以上の対話音声 | higurashi | Apache 2.0[^33] |
 | [LFM2.5-Audio-1.5B-JP](https://huggingface.co/LiquidAI/LFM2.5-Audio-1.5B-JP)<br>([1.5B-JP](https://huggingface.co/LiquidAI/LFM2.5-Audio-1.5B-JP)) | **2026** | LFM2.5-Audio<br>(LFM2 + FastConformer) | 不明 | Liquid AI | LFM Open License v1.0 |
@@ -924,3 +925,5 @@
 [^37]: ライセンスとは別に、モデルカード上では本人の同意なき声の模倣・なりすまし、合成音声を用いた誤情報拡散などを禁止しており、派生元の Irodori-TTS の利用上の注意も適用される。
 
 [^38]: ライセンスとは別に、モデルカード上では研究・評価目的の研究プレビュー版と位置づけられており、実運用での利用や、健康・安全・権利・金銭に関わる意思決定への利用は想定されていない。
+
+[^39]: ライセンスとは別に、音声を生成する部分の一部は Kyutai の Moshi（[kyutai/moshiko-pytorch-bf16](https://huggingface.co/kyutai/moshiko-pytorch-bf16)、CC BY 4.0）を初期値として追加学習しており、第三者の著作物の表示は NOTICE に記載されている。また、モデルカード上ではなりすましや詐欺などの悪意ある目的での使用を意図していないと明記されている。
