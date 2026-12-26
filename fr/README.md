@@ -413,6 +413,7 @@ Modèles entraînés spécifiquement pour la traduction. En règle générale, c
 
 |    | Année de sortie | Longueur Maximale du Contexte | Développeur  |  Licence |
 |:---|:---:|:---:|:---:|:---:|
+| [comsat-embed-ja](https://blog.sionic.jp/comsat-embed)<br>([8b](https://huggingface.co/sionic-ai/comsat-embed-ja-8b-preview), [0.3b](https://huggingface.co/sionic-ai/comsat-embed-ja-0.3b-preview)) | **2026** | 8,192 | Sionic AI | CC BY-NC 4.0 |
 | [Ruri-v3](https://huggingface.co/collections/cl-nagoya/ruri-v3)<br>([v3-30m](https://huggingface.co/cl-nagoya/ruri-v3-30m), [v3-70m](https://huggingface.co/cl-nagoya/ruri-v3-70m), [v3-130m](https://huggingface.co/cl-nagoya/ruri-v3-130m), [v3-310m](https://huggingface.co/cl-nagoya/ruri-v3-310m)) | 2025 | 8,192 | Nagoya University Sasano Group | Apache 2.0 |
 | [PLaMo-Embedding-1B](https://tech.preferred.jp/ja/blog/plamo-embedding-1b/)<br>([1b](https://huggingface.co/pfnet/plamo-embedding-1b)) | 2025 | 4,096 | Preferred Networks | Apache 2.0 |
 | [Sarashina-Embedding-v2](https://www.sbintuitions.co.jp/blog/entry/2025/08/20/160139)<br>([v2-1b](https://huggingface.co/sbintuitions/sarashina-embedding-v2-1b)) | 2025 | 8,192 | SB Intuitions | Sarashina Model NonCommercial License |
