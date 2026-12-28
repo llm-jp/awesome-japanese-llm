@@ -386,6 +386,7 @@
 | [日本語BigBird](https://huggingface.co/nlp-waseda/bigbird-base-japanese) | 2023 | BigBird (base) | **4,096** | 日本語 Wikipedia <br> + Japanese CC-100 <br> + Japanese OSCAR | 早大 河原研 | CC BY-SA 4.0 | [◯](https://huggingface.co/nlp-waseda/bigbird-base-japanese) |
 | [日本語LayoutLM](https://www.anlp.jp/proceedings/annual_meeting/2023/pdf_dir/Q2-7.pdf) | 2024 | LayoutLM (base) | 512 | 東北大BERT (base, v2) で重みを初期化した上で、日本語 Wikipedia の文章とレイアウトで事前学習 | 日本総合研究所 | CC BY-SA 3.0 | [◯](https://huggingface.co/jri-advtechlab/layoutlm-wikipedia-ja) |
 | [layoutlmv3-japanese-preview](https://huggingface.co/llm-jp/layoutlmv3-japanese-preview) | **2026** | LayoutLMv3 (base) | 512 | 早大RoBERTa (base) で重みを初期化した上で、NDL WARP の日本語Webページ（約2,000万件）と文書画像（PubLayNet, DocLayNet）で事前学習 | 大規模言語モデル研究開発センター | Apache 2.0 | [◯](https://huggingface.co/llm-jp/layoutlmv3-japanese-preview) |
+| [layoutlmv3-japanese](https://huggingface.co/llm-jp/layoutlmv3-japanese) | **2026** | LayoutLMv3 (base) | 512 | XLM-RoBERTa (base) で重みを初期化した上で、NDL WARP の日本語PDF（約2,000万ページ）と英語PDF（約90万ページ、pdfa-eng-wds）で事前学習 | 大規模言語モデル研究開発センター | Apache 2.0 | [◯](https://huggingface.co/llm-jp/layoutlmv3-japanese) |
 
 <a id="autoencoding-domain-specific"></a>
 ### ドメイン特化型
