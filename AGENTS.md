@@ -31,7 +31,9 @@ See CONTRIBUTING.md for:
 
 ### Section Selection (Most Important)
 
-Models are classified into sections based on training approach. **Evidence is required for classification.**
+Placement has **two levels**. Choose the `###` section by training approach first, then choose the `####` subsection by domain. Stopping after the first level is the most common placement mistake — a domain-specific model then lands in 汎用 even though the domain table exists right below it.
+
+**Level 1 — training approach (`###`).** Evidence is required for classification.
 
 | Section | Criteria |
 |---------|----------|
@@ -44,6 +46,21 @@ Models are classified into sections based on training approach. **Evidence is re
 - Check HuggingFace README for explicit statements about training methodology
 - "Optimized for Japanese" or "Japanese chat model" alone is NOT evidence of continual pre-training
 - Models derived from Japanese continual pre-training models (e.g., Swallow, ELYZA) belong in 継続事前学習 section
+
+**Level 2 — 汎用 vs ドメイン特化型 (`####`).** The main generative `###` sections (スクラッチ学習モデル / 継続事前学習 / 事後学習のみ, and テキストからの画像生成) are split into `#### 汎用` and `#### ドメイン特化型`. Deciding only the `###` section is an incomplete classification.
+
+| Subsection | Criteria |
+|-----------|----------|
+| 汎用 | General-purpose models with no single target domain |
+| ドメイン特化型 | Models whose training or intended use mainly targets one domain (医療 / 金融 / 学術・科学 / 法務 / 対話 / ビジネス など) |
+
+- **A domain focus overrides the base-model family.** A model built on a Japanese scratch base (LLM-jp-4, PLaMo, ...) is still ドメイン特化型 when it targets one domain. Precedent: `sci-llm-jp-4-8b-thinking` is built on `llm-jp-4-8b-base` but continually pre-trained on academic texts, so it belongs in スクラッチ学習モデル > ドメイン特化型 next to SIP-med-LLM (医療) and PLaMo 3.0 Fin (金融) — **not** in 汎用. The same applies to medical / finance models derived from LLM-jp or other Japanese bases.
+- **The ドメイン特化型 tables have a `ドメイン` column** (`モデル | 公開年 | ドメイン | アーキテクチャ | ...`). If your draft row has nothing to put in that column, or does not fit the target table's header, you are in the wrong subsection.
+- **Reuse the existing domain labels** of the file instead of inventing new ones (JA `医療` / `金融` / `学術` / `対話` / `ビジネス`; EN `Medical` / `Finance` / `Science` / `Dialog` / `Business`; FR `Médical` / `Finance` / `Science` / `Dialogue` / `Affaires`), and keep them aligned across the three language files.
+
+**Mandatory pre-insertion check:** before inserting a row, run `grep -n '^### \|^#### ' README.md` to see the full heading hierarchy, read the header row of the table you are about to edit, and only then place the model. Never infer the section from a nearby model name alone.
+
+**Post-build self-check:** after `yarn docs:build`, look up your model in `.vitepress/dist/models.json` and confirm `category` is the expected anchor (e.g. `generative-scratch-domain-specific`, not `generative-scratch-general`) and that `domain` is filled in for ドメイン特化型 rows. A mismatch means the row is in the wrong table.
 
 ### Non-generative (encoder / embedding) models
 

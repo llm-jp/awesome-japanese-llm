@@ -15,6 +15,14 @@ paths:
 - **Developer column for individuals**: When the developer is an individual (not a company/university/research lab), use the format `個人 (name)` (JA) / `Individual (name)` (EN) / `Individuel (name)` (FR). Do NOT write the HuggingFace username alone.
 - **Developer column — canonical organization names**: Use the project's established label for an organization, consistent across all three language files. When unsure, **grep an existing row for the same developer** rather than inventing a label from the HuggingFace org name. Notable case: LLM-jp models use 「大規模言語モデル研究開発センター」(JA) / "Research and Development Center for Large Language Models" (EN) / "Centre de recherche et développement pour les grands modèles de langage" (FR) — NOT "LLM-jp".
 
+# ドメイン特化型 Tables
+
+The `#### ドメイン特化型` tables of the generative sections have a `ドメイン` column: `モデル | 公開年 | ドメイン | アーキテクチャ | 学習テキスト | 開発元 | ライセンス`.
+
+- A model that has no domain to write belongs in `#### 汎用`; conversely, a model focused on one domain belongs here even when its base is a Japanese scratch model.
+- Reuse the table's existing domain vocabulary rather than inventing a label: JA `医療` / `金融` / `学術` / `対話` / `ビジネス`; EN `Medical` / `Finance` / `Science` / `Dialog` / `Business`; FR `Médical` / `Finance` / `Science` / `Dialogue` / `Affaires`.
+- Ordering follows the same rule as the other generative tables: parameter size descending. The smaller BART / Transformer entries at the bottom of the table stay below the LLM rows.
+
 # 「APIとして提供されているモデル」 Table
 
 This is a top-level `##` section (placed after 音楽言語モデル, before the benchmarks), split by use case into `###` subsections: テキスト生成 / 翻訳 / 埋め込み・リランク / 音声 / 安全性判定（ガードレール）. Put an API-only model in the subsection that matches its use, not in the open-weight model sections. Add a new subsection (with an `api-based-*` anchor, in all three languages) only when no existing one fits.
