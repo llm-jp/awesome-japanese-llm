@@ -106,3 +106,4 @@
 | PLaMo 2 | 2025.09.05 | - | [PLaMo 2 Technical Report](https://arxiv.org/abs/2509.04897) |
 | Semantic-VAE | 2025.09.26 | INTERSPEECH 2026 | [Semantic-VAE: Semantic-Alignment Latent Representation for Better Speech Synthesis](https://arxiv.org/abs/2509.22167) |
 | Nemotron 3 Nano | 2025.12.23 | - | [Nemotron 3 Nano: Open, Efficient Mixture-of-Experts Hybrid Mamba-Transformer Model for Agentic Reasoning](https://arxiv.org/abs/2512.20848) |
+| Fish Audio Drama 3 | 2026.10.13 | - | [Fish Audio Drama 3 Technical Report](https://arxiv.org/abs/2610.18010) |
