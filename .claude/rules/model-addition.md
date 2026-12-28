@@ -9,6 +9,10 @@ paths:
 
 ## Section Selection (Most Important)
 
+Placement has **two levels**: choose the `###` section by training approach, then the `####` subsection by domain (汎用 vs ドメイン特化型). Stopping after the first level is the most common placement mistake.
+
+### Level 1: training approach (`###`)
+
 Models are classified into sections based on training approach. **Evidence is required for classification.**
 
 | Section | Criteria |
@@ -22,6 +26,16 @@ Models are classified into sections based on training approach. **Evidence is re
 - Check HuggingFace README for explicit statements about training methodology
 - "Optimized for Japanese" or "Japanese chat model" alone is NOT evidence of continual pre-training
 - Models derived from Japanese continual pre-training models (e.g., Swallow, ELYZA) belong in 継続事前学習 section
+
+### Level 2: 汎用 vs ドメイン特化型 (`####`)
+
+Every main generative `###` section (スクラッチ学習モデル / 継続事前学習 / 事後学習のみ, and テキストからの画像生成) is split into `#### 汎用` and `#### ドメイン特化型`. Both levels must be decided before writing the row.
+
+- **A domain focus overrides the base-model family.** A model built from a Japanese base (LLM-jp-4, PLaMo, ...) but trained or intended mainly for one domain (医療 / 金融 / 学術・科学 / 法務 / 対話 / ビジネス など) belongs in ドメイン特化型, not 汎用. Precedent: `sci-llm-jp-4-8b-thinking` (base `llm-jp-4-8b-base`, continual pre-training on academic texts) → スクラッチ学習モデル > ドメイン特化型, alongside SIP-med-LLM (医療) and PLaMo 3.0 Fin (金融).
+- **The ドメイン特化型 tables have a `ドメイン` column.** A row with nothing to put there, or one that does not fit the target table's header, is in the wrong subsection.
+- Reuse the domain labels already in the file (JA `医療` / `金融` / `学術` / `対話` / `ビジネス`; EN `Medical` / `Finance` / `Science` / `Dialog` / `Business`; FR `Médical` / `Finance` / `Science` / `Dialogue` / `Affaires`).
+
+Before inserting, run `grep -n '^### \|^#### ' README.md`, read the target table's header row, and only then place the model. Do not pick the section from a nearby model name alone.
 
 ## Non-generative (encoder / embedding) models
 
