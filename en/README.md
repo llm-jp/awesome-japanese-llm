@@ -386,6 +386,7 @@ Models trained specifically for translation. As a rule, this list does not inclu
 | [JapaneseBigBird](https://huggingface.co/nlp-waseda/bigbird-base-japanese) | 2023 | BigBird (base) | **4,096** | Japanese Wikipedia, Japanese CC&#x2011;100, Japanese OSCAR | Waseda Kawahara Lab | CC BY&#x2011;SA 4.0 | [◯](https://huggingface.co/nlp-waseda/bigbird-base-japanese) |
 | [JapaneseLayoutLM](https://huggingface.co/jri-advtechlab/layoutlm-wikipedia-ja) | 2024 | LayoutLM (base) | 512 | Pre-trained on Japanese Wikipedia, initialized with TohokuUniversityBERT | The Japan Research Institute, Limited | CC BY-SA 3.0 | [◯](https://huggingface.co/jri-advtechlab/layoutlm-wikipedia-ja) |
 | [layoutlmv3-japanese-preview](https://huggingface.co/llm-jp/layoutlmv3-japanese-preview) | **2026** | LayoutLMv3 (base) | 512 | Initialized with WasedaRoBERTa (base), then pre-trained on ~20M Japanese web pages from NDL WARP and document images (PubLayNet, DocLayNet) | Research and Development Center for Large Language Models | Apache 2.0 | [◯](https://huggingface.co/llm-jp/layoutlmv3-japanese-preview) |
+| [layoutlmv3-japanese](https://huggingface.co/llm-jp/layoutlmv3-japanese) | **2026** | LayoutLMv3 (base) | 512 | Initialized with XLM-RoBERTa (base), then pre-trained on ~20M Japanese PDF pages from NDL WARP and ~0.9M English PDF pages (pdfa-eng-wds) | Research and Development Center for Large Language Models | Apache 2.0 | [◯](https://huggingface.co/llm-jp/layoutlmv3-japanese) |
 
 <a id="autoencoding-domain-specific"></a>
 ### Domain Specific
