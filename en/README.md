@@ -603,6 +603,7 @@ Models trained specifically for translation. As a rule, this list does not inclu
 
 |    | Release Year |  Base Model  |  Training Data  |  Developer  | License |
 |:---|:---:|:---:|:---:|:---:|:---:|
+| [Drama-3-Japanese](https://huggingface.co/collections/Aratako/drama-3-japanese)<br>([v2](https://huggingface.co/Aratako/Drama-3-Japanese-v2), [v1](https://huggingface.co/Aratako/Drama-3-Japanese)) | **2026** | TTS built on Fish Audio Drama 3 (**35b-A3B**)<br>(MoE text backbone + Codebook-MTP audio decoder) | Japanese speech (v2: approx. 82,000 hours, v1: approx. 70,000 hours)<br>Additional LoRA training (token embeddings and audio decoder also trained) | Individual ([Chihiro Arata](https://scholar.google.com/citations?user=HqP5xK4AAAAJ&hl=ja)) | Fish Audio Community License, Version 1.0[^40] |
 | [LongTail-TTS](https://pub.sakana.ai/j-tts/)<br>([longtail-tts](https://huggingface.co/SakanaAI/longtail-tts)) | **2026** | TTS built on Qwen3-TTS-12Hz-1.7B-Base (**1.9b**) | Japanese real speech, HTR Dataset (139k hours of speech synthesized with a ruby-guided teacher model) | Sakana AI | Sakana AI LongTail-TTS Non-Commercial License |
 
 <a id="speech-foundation"></a>
@@ -932,3 +933,5 @@ When referencing this repository, please cite as follows:
 [^38]: Despite the Apache 2.0 license, the model card describes the model as a research preview released for research and evaluation purposes, and states that it has not been validated for production use and should not be used for decisions that affect people's health, safety, rights, or finances.
 
 [^39]: In addition to the license, part of the speech generation component is further trained from Kyutai's Moshi ([kyutai/moshiko-pytorch-bf16](https://huggingface.co/kyutai/moshiko-pytorch-bf16), CC BY 4.0), and third-party attributions are listed in NOTICE. The model card also states that the model is not intended for malicious purposes such as impersonation or fraud.
+
+[^40]: The Fish Audio Community License permits commercial use only while annual revenue is below USD 500,000, requires a separate license for hosted services that let third parties generate speech, and prohibits imitating a person's voice without their consent.

@@ -603,6 +603,7 @@
 
 |    | 公開年 |  ベースモデル  |  学習コーパス  |  開発元  | ライセンス |
 |:---|:---:|:---:|:---:|:---:|:---:|
+| [Drama-3-Japanese](https://huggingface.co/collections/Aratako/drama-3-japanese)<br>([v2](https://huggingface.co/Aratako/Drama-3-Japanese-v2), [v1](https://huggingface.co/Aratako/Drama-3-Japanese)) | **2026** | Fish Audio Drama 3 ベースのTTS (**35b-A3B**)<br>(MoE テキストバックボーン + Codebook-MTP 音声デコーダ) | 日本語音声（v2: 約82,000時間, v1: 約70,000時間）<br>LoRA による追加学習（トークン埋め込み・音声デコーダも学習） | 個人 ([Chihiro Arata](https://scholar.google.com/citations?user=HqP5xK4AAAAJ&hl=ja)) | Fish Audio Community License, Version 1.0[^40] |
 | [LongTail-TTS](https://pub.sakana.ai/j-tts/)<br>([longtail-tts](https://huggingface.co/SakanaAI/longtail-tts)) | **2026** | Qwen3-TTS-12Hz-1.7B-Base ベースのTTS (**1.9b**) | 日本語の実音声, HTR Dataset（ルビ付き教師モデルで合成した音声 13.9 万時間） | Sakana AI | Sakana AI LongTail-TTS Non-Commercial License |
 
 <a id="speech-foundation"></a>
@@ -932,3 +933,5 @@
 [^38]: ライセンスとは別に、モデルカード上では研究・評価目的の研究プレビュー版と位置づけられており、実運用での利用や、健康・安全・権利・金銭に関わる意思決定への利用は想定されていない。
 
 [^39]: ライセンスとは別に、音声を生成する部分の一部は Kyutai の Moshi（[kyutai/moshiko-pytorch-bf16](https://huggingface.co/kyutai/moshiko-pytorch-bf16)、CC BY 4.0）を初期値として追加学習しており、第三者の著作物の表示は NOTICE に記載されている。また、モデルカード上ではなりすましや詐欺などの悪意ある目的での使用を意図していないと明記されている。
+
+[^40]: Fish Audio Community License は、年間収益が 50 万米ドル未満の場合に限り商用利用を認め、音声合成を第三者に提供するホスト型サービスには別途ライセンスを要求する。また、本人の同意のない声の模倣・なりすましを禁止している。

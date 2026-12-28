@@ -603,6 +603,7 @@ Modèles entraînés spécifiquement pour la traduction. En règle générale, c
 
 |    | Année de sortie |  Modèle de base  |  Données d'entraînement  |  Développeur  |  Licence |
 |:---|:---:|:---:|:---:|:---:|:---:|
+| [Drama-3-Japanese](https://huggingface.co/collections/Aratako/drama-3-japanese)<br>([v2](https://huggingface.co/Aratako/Drama-3-Japanese-v2), [v1](https://huggingface.co/Aratako/Drama-3-Japanese)) | **2026** | TTS basé sur Fish Audio Drama 3 (**35b-A3B**)<br>(backbone texte MoE + décodeur audio Codebook-MTP) | Parole japonaise (v2 : environ 82 000 heures, v1 : environ 70 000 heures)<br>Entraînement LoRA supplémentaire (embeddings de tokens et décodeur audio également entraînés) | Individuel ([Chihiro Arata](https://scholar.google.com/citations?user=HqP5xK4AAAAJ&hl=ja)) | Fish Audio Community License, Version 1.0[^40] |
 | [LongTail-TTS](https://pub.sakana.ai/j-tts/)<br>([longtail-tts](https://huggingface.co/SakanaAI/longtail-tts)) | **2026** | TTS basé sur Qwen3-TTS-12Hz-1.7B-Base (**1.9b**) | Parole réelle japonaise, HTR Dataset (139 000 heures de parole synthétisée avec un modèle enseignant guidé par rubis) | Sakana AI | Sakana AI LongTail-TTS Non-Commercial License |
 
 <a id="speech-foundation"></a>
@@ -932,3 +933,5 @@ Lorsque vous référencez ce répertoire, veuillez le citer comme suit:
 [^38]: Indépendamment de la licence Apache 2.0, la carte du modèle présente celui-ci comme un aperçu de recherche publié à des fins de recherche et d'évaluation, et indique qu'il n'a pas été validé pour un usage en production et qu'il ne doit pas servir à des décisions touchant à la santé, à la sécurité, aux droits ou aux finances des personnes.
 
 [^39]: Indépendamment de la licence, une partie du composant de génération de parole est issue d'un entraînement complémentaire à partir de Moshi de Kyutai ([kyutai/moshiko-pytorch-bf16](https://huggingface.co/kyutai/moshiko-pytorch-bf16), CC BY 4.0), et les attributions de tiers figurent dans NOTICE. La carte du modèle précise également que le modèle n'est pas destiné à des usages malveillants tels que l'usurpation d'identité ou la fraude.
+
+[^40]: La Fish Audio Community License n'autorise l'usage commercial que tant que le chiffre d'affaires annuel reste inférieur à 500 000 USD, exige une licence distincte pour les services hébergés qui permettent à des tiers de générer de la parole, et interdit l'imitation de la voix d'une personne sans son consentement.
